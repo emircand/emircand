@@ -16,12 +16,12 @@ STEP = 190                       # distance between two stops
 RM = "@media(prefers-reduced-motion:reduce){*{animation:none!important}}"
 
 STOPS = [  # title, badge, two lines of dialogue, seconds
-    ("Emircan", "", "Hi, I'm Emircan, a full stack developer.", "Every building here is an app I built.", 6.5),
-    ("Araç Takip", "public", "Keeps a waste collection fleet in order:", "trips, fuel, paperwork and breakdowns.", 6.5),
-    ("Maliyet Analizi", "public", "Reads the ministry's unit price PDFs and", "writes today's building cost to Excel.", 6.5),
-    ("Sümen", "private", "A lawyer's whole case file on one desk,", "whatever format each document came in.", 6.5),
-    ("Budgy", "private", "Income, spending, budgets, investments.", "The data never leaves your computer.", 6.5),
-    ("Bağlama Öğrenici", "private", "Shows the score, holds a 9/8 aksak beat", "and helps you tune your bağlama.", 7.5),
+    ("Emircan", "", "Hi, I'm Emircan, a software engineer.", "Every building here is an app I built.", 6.5),
+    ("Araç Takip", "public", "Keeps a waste collection fleet in order", "and flags trucks that burn extra fuel.", 6.5),
+    ("Maliyet Analizi", "public", "Rebuilds price tables from ministry PDFs", "and checks the arithmetic on the way.", 6.5),
+    ("Sümen", "private", "A lawyer's whole case file on one desk,", "with search that understands Turkish.", 6.5),
+    ("Budgy", "private", "A budget that adds up to the last kuruş", "and never leaves your computer.", 6.5),
+    ("Bağlama Öğrenici", "private", "Scores, a 9/8 metronome and a tuner", "for an octave with 53 commas in it.", 7.5),
 ]
 WALK, OUTRO = 2.6, 2.0
 BUILDINGS = [town.garage, town.site, town.law, town.bank, town.saz_house]
@@ -309,7 +309,7 @@ def hero():
 
     desc = ("A pixel art street in Ankara. A character and a white Angora cat walk past five buildings, one per app: "
             + ", ".join(s[0] for s in STOPS[1:]) + ". The day turns from morning to night on the way.")
-    return svg(W, H, "Emircan Demirel, full stack developer in Ankara", desc, "".join(css), "".join(defs),
+    return svg(W, H, "Emircan Demirel, software engineer in Ankara", desc, "".join(css), "".join(defs),
                f'<g clip-path="url(#f)">{"".join(b)}</g>{corners(W, H)}')
 
 
