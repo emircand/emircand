@@ -1,6 +1,6 @@
 <a href="https://github.com/emircand?tab=repositories"><img src="assets/town.svg" width="100%" alt="Animated pixel art street in Ankara titled Emircan Demirel. A character and a white Angora cat walk past five buildings, one per app, as the day turns to night."></a>
 
-I'm a full stack developer in Ankara. At **GİB Teknoloji** I'm on the modernization team, moving legacy enterprise systems to Spring Boot and React. The buildings on this street are apps I built myself.
+I'm a full stack developer in Ankara. At **key yazılım** I'm on the modernization team, moving legacy enterprise systems to Spring Boot and React. The buildings on this street are apps I built myself.
 
 ### Knock on a door
 
